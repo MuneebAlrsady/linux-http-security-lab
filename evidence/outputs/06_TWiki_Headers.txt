@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Thu, 03 Dec 2026 10:21:15 GMT
+Server: Apache/2.2.8 (Ubuntu) DAV/2
+Last-Modified: Sun, 05 Jan 2003 01:22:55 GMT
+ETag: "12aeb-30e-3b3729d30d9c0"
+Accept-Ranges: bytes
+Content-Length: 782
+Content-Type: text/html
+

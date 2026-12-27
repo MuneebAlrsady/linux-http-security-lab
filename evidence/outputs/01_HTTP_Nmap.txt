@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Thu Dec  3 05:14:38 2026 as: /usr/lib/nmap/nmap --privileged -sV -p 80 -oN 01_HTTP_Nmap.txt 192.168.56.20
+Nmap scan report for 192.168.56.20
+Host is up (0.00018s latency).
+
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Apache httpd 2.2.8 ((Ubuntu) DAV/2)
+MAC Address: [REDACTED] (Oracle VirtualBox virtual NIC)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Dec  3 05:14:44 2026 -- 1 IP address (1 host up) scanned in 6.32 seconds

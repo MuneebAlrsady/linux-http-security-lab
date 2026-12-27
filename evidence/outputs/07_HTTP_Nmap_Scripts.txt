@@ -1,0 +1,13 @@
+# Nmap 7.99 scan initiated Thu Dec  3 05:22:59 2026 as: /usr/lib/nmap/nmap --privileged -p 80 --script http-title,http-server-header,http-methods -oN 07_HTTP_Nmap_Scripts.txt 192.168.56.20
+Nmap scan report for 192.168.56.20
+Host is up (0.00019s latency).
+
+PORT   STATE SERVICE
+80/tcp open  http
+| http-methods: 
+|_  Supported Methods: GET HEAD POST OPTIONS
+|_http-server-header: Apache/2.2.8 (Ubuntu) DAV/2
+|_http-title: Metasploitable2 - Linux
+MAC Address: [REDACTED] (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Thu Dec  3 05:22:59 2026 -- 1 IP address (1 host up) scanned in 0.22 seconds
